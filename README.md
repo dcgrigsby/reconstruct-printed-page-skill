@@ -4,8 +4,6 @@ Turn a phone video of one printed page into an upright PNG. The skill follows th
 
 ![A whole-page view at 3.2 seconds and a close-up at 7.2 seconds from a phone video, beside the upright Bearhawk Companion drawing reconstructed from 18 aligned frames.](assets/video-to-page.png)
 
-The example uses a 21-second phone video of the Bearhawk Companion three-view drawing by R&B Aircraft Co.
-
 Film the page from a few angles. Include a whole-page view if you can, then move closer to fine details with enough overlap to recognize their surroundings. A legible English label helps establish which way is up. The lighting correction works best on a light paper background.
 
 ## Use the skill
@@ -30,7 +28,7 @@ Open `new-scan/composite/composite.png`. The output directory also holds the ref
 
 ## Disclaimer
 
-A reconstruction can shift a line, obscure a digit, or distort scale even where every pixel has coverage. Use the PNG as a reading and reference aid. For measurements, fabrication, or other decisions that depend on exact geometry or wording, verify the detail against the original page or the current authoritative drawing.
+A reconstruction can shift a line, obscure a digit, or distort scale even where every pixel has coverage. It can also clip or distort letters so that a word appears to say something different from the original. Use the PNG as a reading and reference aid. For measurements, fabrication, or other decisions that depend on exact geometry or wording, verify the detail against the original page or the current authoritative drawing.
 
 ## License
 
