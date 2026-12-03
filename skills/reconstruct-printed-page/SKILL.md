@@ -20,3 +20,7 @@ uv run --locked --project "$skill_dir" python "$skill_dir/scripts/reconstruct.py
 4. Where a sweep briefly showed useful detail, rerun in a new directory with higher `--orientation-rate` and `--registration-rate` values. If source changes interrupt words or fine lines, compare a run with `--coherent-strokes`. Retain the version whose detail agrees with the clean sources.
 
 Deliver the reconstructed PNG and identify any region that still needs another view. Unobserved pixels are transparent. A partial reference can grow through overlapping views, but the footage may leave the full page extent unknown. For a reshoot, identify the affected region and ask for a view that includes recognizable surrounding detail.
+
+## Disclaimer
+
+Reconstruction can shift lines, obscure digits, and distort scale even with full coverage. When someone needs an exact dimension or wording, direct them to the original page or current authoritative drawing. The software is distributed under the [Apache License, Version 2.0](LICENSE).

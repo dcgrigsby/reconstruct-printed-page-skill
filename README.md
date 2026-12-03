@@ -6,10 +6,10 @@ Film the page from a few angles. Include a whole-page view if you can, then move
 
 ## Use the skill
 
-From the project where you want to use the skill, give the skills CLI the path to this repository.
+From the project where you want to use the skill, install it from GitHub.
 
 ```sh
-npx skills add "/path/to/reconstruct-printed-page-skill" --skill reconstruct-printed-page
+npx skills add dcgrigsby/reconstruct-printed-page-skill --skill reconstruct-printed-page
 ```
 
 With `uv` and Tesseract's English language data installed, ask your agent to “Reconstruct the printed drawing in my phone video and show me where the footage leaves detail uncertain.” Processing runs on your computer.
@@ -23,6 +23,14 @@ uv run --locked --project "$skill_dir" python "$skill_dir/scripts/reconstruct.py
 ```
 
 Open `new-scan/composite/composite.png`. The output directory also holds the reference image, aligned source views, coverage and quality maps, and source frame numbers. Transparent pixels mark gaps. Review small labels and linework against the source, especially on curled pages or where glare persists. The tool reports an error when it cannot confidently identify or orient the page.
+
+## Disclaimer
+
+A reconstruction can shift a line, obscure a digit, or distort scale even where every pixel has coverage. Use the PNG as a reading and reference aid. For measurements, fabrication, or other decisions that depend on exact geometry or wording, verify the detail against the original page or the current authoritative drawing.
+
+## License
+
+The skill and its code are distributed under the Apache License, Version 2.0. The license includes the warranty disclaimer and limitation of liability. [Read the license](LICENSE).
 
 ## Run the tests
 
