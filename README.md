@@ -2,6 +2,8 @@
 
 Turn a phone video of one printed page into an upright PNG. The skill follows the page through overlapping views, corrects perspective and uneven lighting, and combines detail from the frames. It compares the result with a sharp source view and can restore lettering that blending weakened.
 
+![Two frames from a simulated video of a bench-hook drawing with a moving shadow, beside the upright page reconstructed from seven aligned frames.](assets/video-to-page.png)
+
 Film the page from a few angles. Include a whole-page view if you can, then move closer to fine details with enough overlap to recognize their surroundings. A legible English label helps establish which way is up. The lighting correction works best on a light paper background.
 
 ## Use the skill
